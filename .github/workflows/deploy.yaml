@@ -23,3 +23,4 @@ jobs:
             cd /root/nodejs-application-deploy-github-actions
             git pull
             docker compose up -d --build
+            
